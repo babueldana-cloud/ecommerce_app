@@ -4,7 +4,7 @@ import 'package:provider/provider.dart';
 import '../../providers/auth_provider.dart';
 
 class LoginScreen extends StatefulWidget {
-  const LoginScreen({Key? key}) : super(key: key);
+  const LoginScreen({super.key});
 
   @override
   State<LoginScreen> createState() => _LoginScreenState();
@@ -13,11 +13,13 @@ class LoginScreen extends StatefulWidget {
 class _LoginScreenState extends State<LoginScreen> {
   final _formKey = GlobalKey<FormState>();
 
-  final _usernameController =
-      TextEditingController(text: 'mor_2314');
+  final _usernameController = TextEditingController(
+    text: 'mor_2314',
+  );
 
-  final _passwordController =
-      TextEditingController(text: '83r5^_');
+  final _passwordController = TextEditingController(
+    text: '83r5^_',
+  );
 
   bool _obscurePassword = true;
 
@@ -33,8 +35,10 @@ class _LoginScreenState extends State<LoginScreen> {
       return;
     }
 
-    final authProvider =
-        Provider.of<AuthProvider>(context, listen: false);
+    final authProvider = Provider.of<AuthProvider>(
+      context,
+      listen: false,
+    );
 
     final success = await authProvider.login(
       _usernameController.text.trim(),
@@ -82,7 +86,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   const SizedBox(height: 6),
 
                   const Text(
-                    'Sign in with your Fake Store API account',
+                  'Sign in to continue shopping',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 13,
@@ -112,7 +116,9 @@ class _LoginScreenState extends State<LoginScreen> {
                     controller: _usernameController,
                     decoration: const InputDecoration(
                       labelText: 'Username',
-                      prefixIcon: Icon(Icons.person_outline),
+                      prefixIcon: Icon(
+                        Icons.person_outline,
+                      ),
                     ),
                     validator: (value) {
                       if (value == null ||
@@ -174,41 +180,6 @@ class _LoginScreenState extends State<LoginScreen> {
                             ),
                           )
                         : const Text('Sign In'),
-                  ),
-
-                  const SizedBox(height: 20),
-
-                  Container(
-                    padding: const EdgeInsets.all(12),
-                    decoration: BoxDecoration(
-                      color: Colors.indigo.withValues(alpha: 0.05),
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: const Column(
-                      crossAxisAlignment:
-                          CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          'Demo API Credentials:',
-                          style: TextStyle(
-                            fontWeight: FontWeight.bold,
-                            fontSize: 12,
-                          ),
-                        ),
-
-                        SizedBox(height: 4),
-
-                        Text(
-                          'Username: mor_2314',
-                          style: TextStyle(fontSize: 12),
-                        ),
-
-                        Text(
-                          'Password: 83r5^_',
-                          style: TextStyle(fontSize: 12),
-                        ),
-                      ],
-                    ),
                   ),
                 ],
               ),
