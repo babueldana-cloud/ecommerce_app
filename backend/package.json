@@ -1,0 +1,12 @@
+{
+  "name": "ecommerce-devops-backend",
+  "version": "1.0.0",
+  "description": "Backend service for the DevOps Docker Compose assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}

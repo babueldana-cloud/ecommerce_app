@@ -1,0 +1,209 @@
+Developer Note Book 
+.
+
+📘 Eldana Developer Academy (EDA)
+Module 1 – Computer Fundamentals
+Lesson 1 – Introduction to Computers
+Learning Objectives
+
+By the end of this lesson, I should be able to:
+
+Define a computer.
+Explain the role of the CPU.
+Describe the purpose of RAM.
+Differentiate between RAM and Storage.
+Explain the role of an Operating System.
+Describe what happens when I open an application such as Chrome.
+1. What Is a Computer?
+Definition
+
+A computer is an electronic machine that receives input, processes data, stores information, and produces output.
+
+The Four Basic Functions of a Computer
+Function	Description
+Input	Receives data from the user (keyboard, mouse, microphone, etc.)
+Processing	The CPU processes the received data
+Storage	Saves data either temporarily or permanently
+Output	Displays the processed information to the user
+2. Central Processing Unit (CPU)
+Definition
+
+The Central Processing Unit (CPU) is the brain of the computer. It executes instructions, performs calculations, and controls the operations of the entire computer system.
+
+Responsibilities
+Executes program instructions
+Performs mathematical calculations
+Makes logical decisions
+Coordinates other hardware components
+Example
+
+When JavaScript calculates:
+
+5 + 10
+
+the CPU performs the calculation and returns:
+
+15
+3. Random Access Memory (RAM)
+Definition
+
+RAM (Random Access Memory) is temporary memory that stores the programs and data currently being used by the computer.
+
+Characteristics
+Temporary storage
+Very fast
+Cleared when the computer is turned off
+Helps programs run efficiently
+Example
+
+When you open:
+
+Chrome
+VS Code
+Zoom
+
+they are loaded into RAM while they are running.
+
+4. Storage
+Definition
+
+Storage is permanent memory where files, applications, and operating system data are kept even after the computer is turned off.
+
+Examples of Stored Data
+Documents
+Photos
+Videos
+Programming projects
+Applications
+Types
+SSD (Solid State Drive)
+HDD (Hard Disk Drive)
+5. RAM vs Storage
+RAM	Storage
+Temporary	Permanent
+Faster	Slower
+Used while programs run	Used to save files
+Cleared after shutdown	Keeps data after shutdown
+6. Operating System (OS)
+Definition
+
+An Operating System (OS) is system software that manages the computer's hardware and software resources and provides a way for users to interact with the computer.
+
+Examples
+Windows
+Linux
+macOS
+Android
+Main Responsibilities
+Manages CPU
+Manages RAM
+Manages Storage
+Runs applications
+Provides the user interface
+7. What Happens When I Open Chrome?
+I click the Chrome icon.
+Windows receives my request.
+Windows loads Chrome into RAM.
+The CPU begins executing Chrome.
+Chrome opens and displays its interface.
+Key Terms
+Term	Meaning
+Computer	An electronic machine that processes information
+CPU	The brain of the computer
+RAM	Temporary memory
+Storage	Permanent memory
+Operating System	Software that manages the computer
+Summary
+
+A computer receives input, processes data, stores information, and produces output. The CPU performs calculations and executes instructions, while RAM temporarily stores the programs currently in use. Storage permanently saves files and applications. The Operating System manages the hardware and software and allows the user to interact with the computer.
+
+Lesson 2 – How the Internet Works
+Learning Objectives
+
+By the end of this lesson, I should be able to:
+
+Define the Internet.
+Explain the difference between a website and a web page.
+Describe the role of a browser.
+Explain what a server and a client are.
+Describe what happens when a website is opened.
+1. The Internet
+Definition
+
+The Internet is a worldwide network of interconnected computers that communicate and share information.
+
+2. Website
+Definition
+
+A website is a collection of related web pages stored on a server.
+
+Example
+
+A university website may contain:
+
+Home Page
+About Page
+Admissions Page
+Contact Page
+
+All of these pages together form one website.
+
+3. Web Page
+Definition
+
+A web page is a single page within a website.
+
+For example:
+
+YouTube Home
+YouTube Shorts
+Your YouTube Channel
+
+Each is a separate web page.
+
+4. Browser
+Definition
+
+A browser is software that requests, receives, and displays web pages.
+
+Examples
+Google Chrome
+Microsoft Edge
+Mozilla Firefox
+Safari
+5. Server
+Definition
+
+A server is a computer that stores websites, files, or services and sends them to clients when requested.
+
+6. Client
+Definition
+
+A client is a device or application that requests information or services from a server.
+
+Examples include:
+
+Laptop
+Desktop Computer
+Smartphone
+Tablet
+7. What Happens When I Type "youtube.com"?
+I type youtube.com into my browser.
+The browser sends a request through the Internet.
+The request reaches YouTube's server.
+The server prepares the requested data.
+The server sends HTML, CSS, JavaScript, images, and other resources back through the Internet.
+The browser receives the data.
+The browser renders the web page.
+The YouTube homepage appears on my screen.
+Key Terms
+Term	Meaning
+Internet	A worldwide network of connected computers
+Website	A collection of web pages
+Web Page	A single page within a website
+Browser	Software that displays web pages
+Server	A computer that provides data and services
+Client	A device that requests data from a server
+Summary
+
+The Internet connects millions of computers around the world. Websites are collections of web pages stored on servers. A browser requests web pages from a server through the Internet and displays them to the user. Devices such as laptops and smartphones act as clients because they request information from servers.

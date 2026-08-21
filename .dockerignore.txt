@@ -1,0 +1,32 @@
+# Flutter/Dart generated files
+.dart_tool/
+.packages
+.pub/
+build/
+
+# IDE files
+.idea/
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Node dependencies
+node_modules/
+
+# Temporary files
+*.tmp
+*.temp

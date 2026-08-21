@@ -37,7 +37,7 @@ class AppTheme {
         ),
       ),
 
-      cardTheme: CardThemeData(
+      cardTheme: const CardThemeData(
         color: surfaceColor,
         elevation: 2,
         shadowColor: Color(0x0D000000),
